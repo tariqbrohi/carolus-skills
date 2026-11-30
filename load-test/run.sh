@@ -3,4 +3,4 @@
 set -eu
 HERE="$(cd "$(dirname "$0")" && pwd)"
 [ -f /job/input.json ] || { echo "missing /job/input.json" >&2; exit 2; }
-exec k6 run --quiet --no-usage-report --no-summary "$HERE/test.js"
+exec k6 run --quiet --no-usage-report "$HERE/test.js"
